@@ -52,7 +52,7 @@ GitHub may ask you to enable Actions on the repository. If an upload creates a d
 
 You can add a category just by entering a new category name. Category navigation is generated automatically. Cost filtering uses whether the cost text contains “free”; use `Paid` for trial-only products, and describe their trial separately. Learning labels are editorial assessments, not timed tests.
 
-The master workbook contains 71 unique published tools. Costs and limitations were reviewed against official pricing pages on 2026-12-09 (US$, standard individual prices, before tax). Beginner tutorial links and some pricing links are still to be added. The workbook's `tier_status` column is shown in each tool panel as its review status.
+The master workbook contains 101 unique published tools across 17 categories. Costs and limitations for the original 71 were reviewed against official pricing pages on 2026-12-09, and the 30 tools added on 2026-12-15 were reviewed that day (US$, standard individual prices, before tax; Genially is priced in euros). Beginner tutorial links and some pricing links are still to be added. The workbook's `tier_status` column is shown in each tool panel as its review status.
 
 ## 3. Upload the Excel workbook to update the website
 

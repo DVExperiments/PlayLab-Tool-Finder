@@ -22,78 +22,108 @@ For local previews copy images into this covers folder and reload index.html. On
 
 ## Current filename reference
 
-All 71 tools currently have a cover. Keep each image under 500 KB; larger images were resized to 1280 px wide and compressed on 2026-12-15.
+71 of 101 tools have a cover. The 30 tools added on 2026-12-15 don't have one yet and show the plain card until you upload `covers/<id>.png`. Keep each image under 500 KB and ideally 1280 × 720.
 
-| Tool | Cover filename |
-|---|---|
-| Clipchamp | `clipchamp.png` |
-| DaVinci Resolve | `davinci-resolve.png` |
-| CapCut | `capcut.png` |
-| Adobe Premiere | `adobe-premiere.png` |
-| Audacity | `audacity.png` |
-| OBS Studio | `obs-studio.png` |
-| Canva | `canva.png` |
-| Adobe Express | `adobe-express.png` |
-| Affinity | `affinity.png` |
-| Krita | `krita.png` |
-| GIMP | `gimp.png` |
-| Inkscape | `inkscape.png` |
-| Scribus | `scribus.png` |
-| Adobe Photoshop | `adobe-photoshop.png` |
-| Adobe Illustrator | `adobe-illustrator.png` |
-| Miro | `miro.png` |
-| FigJam | `figjam.png` |
-| Google Slides | `google-slides.png` |
-| Figma | `figma.png` |
-| Penpot | `penpot.png` |
-| Wireframe.cc | `wireframe-cc.png` |
-| Google Sites | `google-sites.png` |
-| Wix | `wix.png` |
-| Canva Websites | `canva-websites.png` |
-| WordPress.com | `wordpress-com.png` |
-| Behance | `behance.png` |
-| Adobe Portfolio | `adobe-portfolio.png` |
-| Blender | `blender.png` |
-| Fusion in DaVinci Resolve | `fusion-in-davinci-resolve.png` |
-| Adobe After Effects | `adobe-after-effects.png` |
-| Pexels | `pexels.png` |
-| Unsplash | `unsplash.png` |
-| Pixabay | `pixabay.png` |
-| Google Fonts | `google-fonts.png` |
-| Adobe Stock Free Collection | `adobe-stock-free-collection.png` |
-| iLovePDF | `ilovepdf.png` |
-| Adobe Acrobat | `adobe-acrobat.png` |
-| Excalidraw | `excalidraw.png` |
-| MindMeister | `mindmeister.png` |
-| Padlet | `padlet.png` |
-| Google Scholar | `google-scholar.png` |
-| ZoteroBib | `zoterobib.png` |
-| Connected Papers | `connected-papers.png` |
-| Semantic Scholar | `semantic-scholar.png` |
-| Framer | `framer.png` |
-| diagrams.net | `diagrams-net.png` |
-| Photopea | `photopea.png` |
-| Piktochart | `piktochart.png` |
-| Kapwing | `kapwing.png` |
-| BandLab | `bandlab.png` |
-| Soundtrap | `soundtrap.png` |
-| ChatGPT | `chatgpt.png` |
-| Google AI Studio | `google-ai-studio.png` |
-| Hugging Face Spaces | `hugging-face-spaces.png` |
-| Teachable Machine | `teachable-machine.png` |
-| CodePen | `codepen.png` |
-| Replit | `replit.png` |
-| StackBlitz | `stackblitz.png` |
-| GitHub Codespaces | `github-codespaces.png` |
-| Flourish | `flourish.png` |
-| Kumu | `kumu.png` |
-| RAWGraphs | `rawgraphs.png` |
-| Datawrapper | `datawrapper.png` |
-| Observable | `observable.png` |
-| Tinkercad | `tinkercad.png` |
-| Spline | `spline.png` |
-| Sketchfab | `sketchfab.png` |
-| Vectary | `vectary.png` |
-| GitHub Pages | `github-pages.png` |
-| Carrd | `carrd.png` |
-| Notion | `notion.png` |
+| Tool | Cover filename | Cover uploaded? |
+|---|---|---|
+| Clipchamp | `clipchamp.png` | Yes |
+| DaVinci Resolve | `davinci-resolve.png` | Yes |
+| CapCut | `capcut.png` | Yes |
+| Adobe Premiere | `adobe-premiere.png` | Yes |
+| Audacity | `audacity.png` | Yes |
+| OBS Studio | `obs-studio.png` | Yes |
+| Canva | `canva.png` | Yes |
+| Adobe Express | `adobe-express.png` | Yes |
+| Affinity | `affinity.png` | Yes |
+| Krita | `krita.png` | Yes |
+| GIMP | `gimp.png` | Yes |
+| Inkscape | `inkscape.png` | Yes |
+| Scribus | `scribus.png` | Yes |
+| Adobe Photoshop | `adobe-photoshop.png` | Yes |
+| Adobe Illustrator | `adobe-illustrator.png` | Yes |
+| Miro | `miro.png` | Yes |
+| FigJam | `figjam.png` | Yes |
+| Google Slides | `google-slides.png` | Yes |
+| Figma | `figma.png` | Yes |
+| Penpot | `penpot.png` | Yes |
+| Wireframe.cc | `wireframe-cc.png` | Yes |
+| Google Sites | `google-sites.png` | Yes |
+| Wix | `wix.png` | Yes |
+| Canva Websites | `canva-websites.png` | Yes |
+| WordPress.com | `wordpress-com.png` | Yes |
+| Behance | `behance.png` | Yes |
+| Adobe Portfolio | `adobe-portfolio.png` | Yes |
+| Blender | `blender.png` | Yes |
+| Fusion in DaVinci Resolve | `fusion-in-davinci-resolve.png` | Yes |
+| Adobe After Effects | `adobe-after-effects.png` | Yes |
+| Pexels | `pexels.png` | Yes |
+| Unsplash | `unsplash.png` | Yes |
+| Pixabay | `pixabay.png` | Yes |
+| Google Fonts | `google-fonts.png` | Yes |
+| Adobe Stock Free Collection | `adobe-stock-free-collection.png` | Yes |
+| iLovePDF | `ilovepdf.png` | Yes |
+| Adobe Acrobat | `adobe-acrobat.png` | Yes |
+| Excalidraw | `excalidraw.png` | Yes |
+| MindMeister | `mindmeister.png` | Yes |
+| Padlet | `padlet.png` | Yes |
+| Google Scholar | `google-scholar.png` | Yes |
+| ZoteroBib | `zoterobib.png` | Yes |
+| Connected Papers | `connected-papers.png` | Yes |
+| Semantic Scholar | `semantic-scholar.png` | Yes |
+| Framer | `framer.png` | Yes |
+| diagrams.net | `diagrams-net.png` | Yes |
+| Photopea | `photopea.png` | Yes |
+| Piktochart | `piktochart.png` | Yes |
+| Kapwing | `kapwing.png` | Yes |
+| BandLab | `bandlab.png` | Yes |
+| Soundtrap | `soundtrap.png` | Yes |
+| ChatGPT | `chatgpt.png` | Yes |
+| Google AI Studio | `google-ai-studio.png` | Yes |
+| Hugging Face Spaces | `hugging-face-spaces.png` | Yes |
+| Teachable Machine | `teachable-machine.png` | Yes |
+| CodePen | `codepen.png` | Yes |
+| Replit | `replit.png` | Yes |
+| StackBlitz | `stackblitz.png` | Yes |
+| GitHub Codespaces | `github-codespaces.png` | Yes |
+| Flourish | `flourish.png` | Yes |
+| Kumu | `kumu.png` | Yes |
+| RAWGraphs | `rawgraphs.png` | Yes |
+| Datawrapper | `datawrapper.png` | Yes |
+| Observable | `observable.png` | Yes |
+| Tinkercad | `tinkercad.png` | Yes |
+| Spline | `spline.png` | Yes |
+| Sketchfab | `sketchfab.png` | Yes |
+| Vectary | `vectary.png` | Yes |
+| GitHub Pages | `github-pages.png` | Yes |
+| Carrd | `carrd.png` | Yes |
+| Notion | `notion.png` | Yes |
+| Gemini Notebook (NotebookLM) | `notebooklm.png` | Not yet |
+| Microsoft Copilot | `microsoft-copilot.png` | Not yet |
+| Claude | `claude.png` | Not yet |
+| Gemini | `gemini.png` | Not yet |
+| Zotero | `zotero.png` | Not yet |
+| ResearchRabbit | `researchrabbit.png` | Not yet |
+| Elicit | `elicit.png` | Not yet |
+| Twine | `twine.png` | Not yet |
+| Scratch | `scratch.png` | Not yet |
+| GDevelop | `gdevelop.png` | Not yet |
+| Godot | `godot.png` | Not yet |
+| Pencil2D | `pencil2d.png` | Not yet |
+| Rive | `rive.png` | Not yet |
+| LottieFiles | `lottiefiles.png` | Not yet |
+| Freesound | `freesound.png` | Not yet |
+| Uppbeat | `uppbeat.png` | Not yet |
+| Coolors | `coolors.png` | Not yet |
+| Adobe Color | `adobe-color.png` | Not yet |
+| The Noun Project | `noun-project.png` | Not yet |
+| Squoosh | `squoosh.png` | Not yet |
+| remove.bg | `remove-bg.png` | Not yet |
+| WebAIM Contrast Checker | `webaim-contrast-checker.png` | Not yet |
+| Milanote | `milanote.png` | Not yet |
+| Trello | `trello.png` | Not yet |
+| Microsoft PowerPoint | `powerpoint.png` | Not yet |
+| Gamma | `gamma.png` | Not yet |
+| Genially | `genially.png` | Not yet |
+| Loom | `loom.png` | Not yet |
+| Shotcut | `shotcut.png` | Not yet |
+| iMovie | `imovie.png` | Not yet |

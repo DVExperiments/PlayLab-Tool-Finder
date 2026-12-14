@@ -44,6 +44,11 @@ GitHub may ask you to enable Actions on the repository. If an upload creates a d
 | last_checked | Recommended | Last feature/plan verification date as text; leave blank if not verified |
 | rank | Optional | Number: lower values appear first in curator order; blank defaults to 100 |
 | published | Optional | `yes` to display, `no` to hide. Blank displays the tool |
+| account_required | Recommended | Exactly `No`, `Optional` or `Yes`. Drives the **No account needed** filter and badge |
+| min_age | Recommended | Minimum sign-up age from the provider's terms, e.g. `13+`, `18+`, `No sign-up`, `Not stated` |
+| under_16 | Recommended | Exactly `Yes`, `With permission`, `No` or `Not stated`. Drives the **Under-16s** filter; `No` shows an "18+ only"-style badge |
+| age_note | Recommended | One or two plain sentences explaining the account and age rules |
+| similar | Optional | Up to 3 tool ids, comma-separated, to pin as Similar tools. Blank lets the site choose |
 
 You can add a category just by entering a new category name. Category navigation is generated automatically. Cost filtering uses whether the cost text contains “free”; use `Paid` for trial-only products, and describe their trial separately. Learning labels are editorial assessments, not timed tests.
 
@@ -68,6 +73,10 @@ The action rebuilds the whole directory from the workbook; removed rows disappea
 - Hide: set `published` to `no`. This removes it from the UI but is NOT a privacy control: the workbook remains public.
 - Reorder: adjust `rank`. Ordering is editorial preference, not a quality score.
 - Remove: delete its row and re-upload.
+- Link to one tool: open a tool and choose **Copy a link to this tool**, or add `#tool=` and the tool's id to the site address, e.g. `https://YOUR-USERNAME.github.io/playlab-tool-finder/#tool=canva`. If the finder is embedded in a Google Site, the copied link opens the finder on its own page.
+- Similar tools: chosen by category, shared keywords, learning curve and cost. Pin specific ones with the `similar` column.
+- Search: matches name, category, best for, description, platform, cost, free and paid features, limitations, the free verdict, the first project and the age note. Every word typed must match.
+- Account and age: details were checked against each provider's terms on 2026-12-15. They are not a content-safety rating, so recheck before relying on them for under-16s; the date is shown in each tool panel (`AGE_CHECKED` near the top of `app.js`).
 - Feedback link: the student resource request form is linked in the sidebar (`index.html`) and at the foot of every tool panel (the `FEEDBACK` constant near the top of `app.js`). Change both if the form moves.
 - Change look: colours, spacing and breakpoints are in `style.css`. Text and structure are in `index.html`; interactive behaviour is in `app.js`.
 

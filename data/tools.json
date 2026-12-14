@@ -18,11 +18,15 @@
     "last_checked": "2026-12-09",
     "rank": 1.0,
     "published": "yes",
-    "account_required": "Usually",
+    "account_required": "Yes",
     "free_notes_raw": "AI video editing tools\nAI audio editing tools\nTrim, crop, resize, and rotate assets\nScreen, camera, and video recorder\nAnimated text and titles\nWatermark-free video exports\nExport audio only\nExport video resolution up to 1080p HD\nContent backup on OneDrive\nFree stock assets\nFree filters and effects",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "User-supplied curated list (12 Nov 2026)",
-    "student_activity": "Create a small project using interviews, class videos and simple presentations, then explain one decision you made and what you would change."
+    "student_activity": "Create a small project using interviews, class videos and simple presentations, then explain one decision you made and what you would change.",
+    "min_age": "13+",
+    "under_16": "With permission",
+    "age_note": "Needs a Microsoft account. In New Zealand, under-16s need a parent-managed Microsoft account (Microsoft Family). Schools can provide Clipchamp through Microsoft 365 Education.",
+    "similar": ""
   },
   {
     "id": "davinci-resolve",
@@ -43,11 +47,15 @@
     "last_checked": "2026-12-09",
     "rank": 2.0,
     "published": "yes",
-    "account_required": "Check account requirements",
+    "account_required": "No",
     "free_notes_raw": "",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "Earlier Creative Tools Guide",
-    "student_activity": "Create a small project using detailed editing, colour grading and sound, then explain one decision you made and what you would change."
+    "student_activity": "Create a small project using detailed editing, colour grading and sound, then explain one decision you made and what you would change.",
+    "min_age": "No sign-up",
+    "under_16": "Yes",
+    "age_note": "Free download (a short registration form, not an account). Installed desktop app.",
+    "similar": ""
   },
   {
     "id": "capcut",
@@ -68,11 +76,15 @@
     "last_checked": "2026-12-09",
     "rank": 3.0,
     "published": "yes",
-    "account_required": "Check account requirements",
+    "account_required": "Yes",
     "free_notes_raw": "",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "Earlier Creative Tools Guide",
-    "student_activity": "Create a small project using vertical videos and social content, then explain one decision you made and what you would change."
+    "student_activity": "Create a small project using vertical videos and social content, then explain one decision you made and what you would change.",
+    "min_age": "13+",
+    "under_16": "With permission",
+    "age_note": "CapCut's terms set 13 as the minimum, and under-18s need a parent's or guardian's consent.",
+    "similar": ""
   },
   {
     "id": "adobe-premiere",
@@ -93,11 +105,15 @@
     "last_checked": "2026-12-09",
     "rank": 4.0,
     "published": "yes",
-    "account_required": "Check account requirements",
+    "account_required": "Yes",
     "free_notes_raw": "",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "Earlier Creative Tools Guide",
-    "student_activity": "Create a small project using detailed production and adobe workflows, then explain one decision you made and what you would change."
+    "student_activity": "Create a small project using detailed production and adobe workflows, then explain one decision you made and what you would change.",
+    "min_age": "13+",
+    "under_16": "With permission",
+    "age_note": "Needs an Adobe account, which is 13+. Adobe asks under-18s to have a parent's or guardian's consent. Under-13s can only use it through a school's Adobe licence.",
+    "similar": ""
   },
   {
     "id": "audacity",
@@ -118,11 +134,15 @@
     "last_checked": "2026-12-09",
     "rank": 5.0,
     "published": "yes",
-    "account_required": "Check account requirements",
+    "account_required": "No",
     "free_notes_raw": "",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "Earlier Creative Tools Guide",
-    "student_activity": "Create a small project using voiceovers, podcasts, trimming and cleaning audio, then explain one decision you made and what you would change."
+    "student_activity": "Create a small project using voiceovers, podcasts, trimming and cleaning audio, then explain one decision you made and what you would change.",
+    "min_age": "No sign-up",
+    "under_16": "Yes",
+    "age_note": "Installed open-source app. No account or sign-up.",
+    "similar": ""
   },
   {
     "id": "obs-studio",
@@ -143,11 +163,15 @@
     "last_checked": "2026-12-09",
     "rank": 6.0,
     "published": "yes",
-    "account_required": "Check account requirements",
+    "account_required": "No",
     "free_notes_raw": "",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "Earlier Creative Tools Guide",
-    "student_activity": "Create a small project using screen recordings, demonstrations and livestreams, then explain one decision you made and what you would change."
+    "student_activity": "Create a small project using screen recordings, demonstrations and livestreams, then explain one decision you made and what you would change.",
+    "min_age": "No sign-up",
+    "under_16": "Yes",
+    "age_note": "Installed open-source app. No account or sign-up.",
+    "similar": ""
   },
   {
     "id": "canva",
@@ -172,7 +196,11 @@
     "free_notes_raw": "Easy drag-and-drop editor and 1,000+ design types\n1.6M+ templates to start fast\n4.7M+ photos, videos, graphics, and audio\n1 Brand Kit (3 colors only)\nAd insights and AI ad creation^\nAccess to Affinity\n5GB of cloud storage\nAI usage\n\nUp to 20 Standard or Premium AI uses^\nNew features:\n\nCanva Offline\nTry Magic Layers",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "User-supplied curated list (12 Nov 2026)",
-    "student_activity": "Create a small project using posters, presentations and social graphics, then explain one decision you made and what you would change."
+    "student_activity": "Create a small project using posters, presentations and social graphics, then explain one decision you made and what you would change.",
+    "min_age": "13+",
+    "under_16": "With permission",
+    "age_note": "Personal Canva accounts are 13+, and Canva expects under-18s to have a parent's or guardian's permission. Younger students can use Canva for Education through their school.",
+    "similar": ""
   },
   {
     "id": "adobe-express",
@@ -193,11 +221,15 @@
     "last_checked": "2026-12-09",
     "rank": 8.0,
     "published": "yes",
-    "account_required": "Usually",
+    "account_required": "Yes",
     "free_notes_raw": "Includes basic editing tools and limited assets\n\nTemplates: Access to 100,000+ static and video templates\n\nAssets: 1M+ royalty-free Adobe Stock photos, videos, music tracks, and design elements2\n\nFonts: Access to 4,000+ fonts from the Adobe Fonts collection.\n\nEditing tools: Standard photo, video, and document editing tools\n\nContent scheduling: Plan and schedule posts to 1 account per social network\n\nVersion history: 10 days\n\nStorage: 5GB\n\nDevices: Works on desktop browsers and mobile phones",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "User-supplied curated list (12 Nov 2026)",
-    "student_activity": "Create a small project using fast graphics and templated content, then explain one decision you made and what you would change."
+    "student_activity": "Create a small project using fast graphics and templated content, then explain one decision you made and what you would change.",
+    "min_age": "13+",
+    "under_16": "With permission",
+    "age_note": "Needs an Adobe account, which is 13+. Adobe asks under-18s to have a parent's or guardian's consent. Under-13s can only use it through a school's Adobe licence. Adobe Express for Education is available to schools.",
+    "similar": ""
   },
   {
     "id": "affinity",
@@ -218,11 +250,15 @@
     "last_checked": "2026-12-09",
     "rank": 9.0,
     "published": "yes",
-    "account_required": "Check account requirements",
+    "account_required": "Yes",
     "free_notes_raw": "",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "Earlier Creative Tools Guide",
-    "student_activity": "Create a small project using photo editing, vector design and page layout, then explain one decision you made and what you would change."
+    "student_activity": "Create a small project using photo editing, vector design and page layout, then explain one decision you made and what you would change.",
+    "min_age": "13+",
+    "under_16": "With permission",
+    "age_note": "Needs a free Canva account, so Canva's 13+ rule applies (under-18s with a parent's or guardian's permission).",
+    "similar": ""
   },
   {
     "id": "krita",
@@ -243,11 +279,15 @@
     "last_checked": "2026-12-09",
     "rank": 10.0,
     "published": "yes",
-    "account_required": "Check account requirements",
+    "account_required": "No",
     "free_notes_raw": "",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "Earlier Creative Tools Guide",
-    "student_activity": "Create a small project using digital painting and illustration, then explain one decision you made and what you would change."
+    "student_activity": "Create a small project using digital painting and illustration, then explain one decision you made and what you would change.",
+    "min_age": "No sign-up",
+    "under_16": "Yes",
+    "age_note": "Installed open-source app. No account or sign-up.",
+    "similar": ""
   },
   {
     "id": "gimp",
@@ -268,11 +308,15 @@
     "last_checked": "2026-12-09",
     "rank": 11.0,
     "published": "yes",
-    "account_required": "Check account requirements",
+    "account_required": "No",
     "free_notes_raw": "",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "Earlier Creative Tools Guide",
-    "student_activity": "Create a small project using image manipulation, retouching and compositing, then explain one decision you made and what you would change."
+    "student_activity": "Create a small project using image manipulation, retouching and compositing, then explain one decision you made and what you would change.",
+    "min_age": "No sign-up",
+    "under_16": "Yes",
+    "age_note": "Installed open-source app. No account or sign-up.",
+    "similar": ""
   },
   {
     "id": "inkscape",
@@ -293,11 +337,15 @@
     "last_checked": "2026-12-09",
     "rank": 12.0,
     "published": "yes",
-    "account_required": "Check account requirements",
+    "account_required": "No",
     "free_notes_raw": "",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "Earlier Creative Tools Guide",
-    "student_activity": "Create a small project using scalable logos, icons, diagrams and vector illustration, then explain one decision you made and what you would change."
+    "student_activity": "Create a small project using scalable logos, icons, diagrams and vector illustration, then explain one decision you made and what you would change.",
+    "min_age": "No sign-up",
+    "under_16": "Yes",
+    "age_note": "Installed open-source app. No account or sign-up.",
+    "similar": ""
   },
   {
     "id": "scribus",
@@ -318,11 +366,15 @@
     "last_checked": "2026-12-09",
     "rank": 13.0,
     "published": "yes",
-    "account_required": "Check account requirements",
+    "account_required": "No",
     "free_notes_raw": "",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "Earlier Creative Tools Guide",
-    "student_activity": "Create a small project using booklets, magazines and print page layout, then explain one decision you made and what you would change."
+    "student_activity": "Create a small project using booklets, magazines and print page layout, then explain one decision you made and what you would change.",
+    "min_age": "No sign-up",
+    "under_16": "Yes",
+    "age_note": "Installed open-source app. No account or sign-up.",
+    "similar": ""
   },
   {
     "id": "adobe-photoshop",
@@ -343,11 +395,15 @@
     "last_checked": "2026-12-09",
     "rank": 14.0,
     "published": "yes",
-    "account_required": "Check account requirements",
+    "account_required": "Yes",
     "free_notes_raw": "",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "Earlier Creative Tools Guide",
-    "student_activity": "Create a small project using detailed photo editing and compositing, then explain one decision you made and what you would change."
+    "student_activity": "Create a small project using detailed photo editing and compositing, then explain one decision you made and what you would change.",
+    "min_age": "13+",
+    "under_16": "With permission",
+    "age_note": "Needs an Adobe account, which is 13+. Adobe asks under-18s to have a parent's or guardian's consent. Under-13s can only use it through a school's Adobe licence.",
+    "similar": ""
   },
   {
     "id": "adobe-illustrator",
@@ -368,11 +424,15 @@
     "last_checked": "2026-12-09",
     "rank": 15.0,
     "published": "yes",
-    "account_required": "Check account requirements",
+    "account_required": "Yes",
     "free_notes_raw": "",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "Earlier Creative Tools Guide",
-    "student_activity": "Create a small project using detailed vector illustration and production graphics, then explain one decision you made and what you would change."
+    "student_activity": "Create a small project using detailed vector illustration and production graphics, then explain one decision you made and what you would change.",
+    "min_age": "13+",
+    "under_16": "With permission",
+    "age_note": "Needs an Adobe account, which is 13+. Adobe asks under-18s to have a parent's or guardian's consent. Under-13s can only use it through a school's Adobe licence.",
+    "similar": ""
   },
   {
     "id": "miro",
@@ -397,7 +457,11 @@
     "free_notes_raw": "3 boards\nTemplates\nFormats incl. Docs, Tables, Slides, and Kanban\nExplore AI\n250+ integrations",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "User-supplied curated list (12 Nov 2026)",
-    "student_activity": "Create a small project using mind maps, group brainstorming and visual mapping, then explain one decision you made and what you would change."
+    "student_activity": "Create a small project using mind maps, group brainstorming and visual mapping, then explain one decision you made and what you would change.",
+    "min_age": "16+",
+    "under_16": "No",
+    "age_note": "Miro's terms say it may not be used by anyone under 16.",
+    "similar": ""
   },
   {
     "id": "figjam",
@@ -418,11 +482,15 @@
     "last_checked": "2026-12-09",
     "rank": 17.0,
     "published": "yes",
-    "account_required": "Usually",
+    "account_required": "Yes",
     "free_notes_raw": "Unlimited drafts\nUI kits and templates\n150 AI credits/day, up to 500 AI credits/mo",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "User-supplied curated list (12 Nov 2026)",
-    "student_activity": "Create a small project using sticky notes, group discussion and idea development, then explain one decision you made and what you would change."
+    "student_activity": "Create a small project using sticky notes, group discussion and idea development, then explain one decision you made and what you would change.",
+    "min_age": "13+",
+    "under_16": "With permission",
+    "age_note": "Figma's terms require you to be old enough to agree to them, and its privacy policy sets 13 as the minimum. Figma AI features are 18+. Schools can apply for Figma for Education.",
+    "similar": ""
   },
   {
     "id": "google-slides",
@@ -443,11 +511,15 @@
     "last_checked": "2026-12-09",
     "rank": 18.0,
     "published": "yes",
-    "account_required": "Check account requirements",
+    "account_required": "Yes",
     "free_notes_raw": "",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "Earlier Creative Tools Guide",
-    "student_activity": "Create a small project using storyboards, shared planning and simple linked prototypes, then explain one decision you made and what you would change."
+    "student_activity": "Create a small project using storyboards, shared planning and simple linked prototypes, then explain one decision you made and what you would change.",
+    "min_age": "13+",
+    "under_16": "Yes",
+    "age_note": "Needs a Google account. In New Zealand you can manage your own from 13; younger users need a parent-managed (Family Link) or school account.",
+    "similar": ""
   },
   {
     "id": "figma",
@@ -472,7 +544,11 @@
     "free_notes_raw": "Unlimited drafts\nUI kits and templates\n150 AI credits/day, up to 500 AI credits/mo",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "User-supplied curated list (12 Nov 2026)",
-    "student_activity": "Create a small project using interface layouts and clickable prototypes, then explain one decision you made and what you would change."
+    "student_activity": "Create a small project using interface layouts and clickable prototypes, then explain one decision you made and what you would change.",
+    "min_age": "13+",
+    "under_16": "With permission",
+    "age_note": "Figma's terms require you to be old enough to agree to them, and its privacy policy sets 13 as the minimum. Figma AI features are 18+. Schools can apply for Figma for Education.",
+    "similar": ""
   },
   {
     "id": "penpot",
@@ -493,11 +569,15 @@
     "last_checked": "2026-12-09",
     "rank": 20.0,
     "published": "yes",
-    "account_required": "Yes for cloud",
+    "account_required": "Yes",
     "free_notes_raw": "Free and fully featured.\nNo limits, no missing tools.\nDesign and collaborate like a pro.",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "User-supplied curated list (12 Nov 2026)",
-    "student_activity": "Create a small project using interface design and prototyping, then explain one decision you made and what you would change."
+    "student_activity": "Create a small project using interface design and prototyping, then explain one decision you made and what you would change.",
+    "min_age": "14+",
+    "under_16": "Yes",
+    "age_note": "Penpot's terms set 14 as the minimum age. Penpot can also be self-hosted by a school.",
+    "similar": ""
   },
   {
     "id": "wireframe-cc",
@@ -518,11 +598,15 @@
     "last_checked": "2026-12-09",
     "rank": 21.0,
     "published": "yes",
-    "account_required": "Check account requirements",
+    "account_required": "Optional",
     "free_notes_raw": "",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "Earlier Creative Tools Guide",
-    "student_activity": "Create a small project using simple early-stage wireframes, then explain one decision you made and what you would change."
+    "student_activity": "Create a small project using simple early-stage wireframes, then explain one decision you made and what you would change.",
+    "min_age": "No sign-up",
+    "under_16": "Yes",
+    "age_note": "You can draw without signing up; an account is only needed to save wireframes.",
+    "similar": ""
   },
   {
     "id": "google-sites",
@@ -547,7 +631,11 @@
     "free_notes_raw": "Unverified – check current plan",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "User-supplied curated list (12 Nov 2026)",
-    "student_activity": "Create a small project using learning journals, project evidence and class sites, then explain one decision you made and what you would change."
+    "student_activity": "Create a small project using learning journals, project evidence and class sites, then explain one decision you made and what you would change.",
+    "min_age": "13+",
+    "under_16": "Yes",
+    "age_note": "Needs a Google account. In New Zealand you can manage your own from 13; younger users need a parent-managed (Family Link) or school account.",
+    "similar": ""
   },
   {
     "id": "wix",
@@ -568,11 +656,15 @@
     "last_checked": "2026-12-09",
     "rank": 23.0,
     "published": "yes",
-    "account_required": "Check account requirements",
+    "account_required": "Yes",
     "free_notes_raw": "",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "Earlier Creative Tools Guide",
-    "student_activity": "Create a small project using visually customised websites and portfolios, then explain one decision you made and what you would change."
+    "student_activity": "Create a small project using visually customised websites and portfolios, then explain one decision you made and what you would change.",
+    "min_age": "13+",
+    "under_16": "With permission",
+    "age_note": "Wix requires users to be over 13 (16 in the EU), or the age of majority where they live.",
+    "similar": ""
   },
   {
     "id": "canva-websites",
@@ -593,11 +685,15 @@
     "last_checked": "2026-12-09",
     "rank": 24.0,
     "published": "yes",
-    "account_required": "Check account requirements",
+    "account_required": "Yes",
     "free_notes_raw": "",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "Earlier Creative Tools Guide",
-    "student_activity": "Create a small project using a quick visual project showcase, then explain one decision you made and what you would change."
+    "student_activity": "Create a small project using a quick visual project showcase, then explain one decision you made and what you would change.",
+    "min_age": "13+",
+    "under_16": "With permission",
+    "age_note": "Personal Canva accounts are 13+, and Canva expects under-18s to have a parent's or guardian's permission. Younger students can use Canva for Education through their school.",
+    "similar": ""
   },
   {
     "id": "wordpress-com",
@@ -618,11 +714,15 @@
     "last_checked": "2026-12-09",
     "rank": 25.0,
     "published": "yes",
-    "account_required": "Check account requirements",
+    "account_required": "Yes",
     "free_notes_raw": "",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "Earlier Creative Tools Guide",
-    "student_activity": "Create a small project using blogs and portfolios that grow over time, then explain one decision you made and what you would change."
+    "student_activity": "Create a small project using blogs and portfolios that grow over time, then explain one decision you made and what you would change.",
+    "min_age": "13+",
+    "under_16": "With permission",
+    "age_note": "WordPress.com's terms set 13 as the minimum (16 in Europe).",
+    "similar": ""
   },
   {
     "id": "behance",
@@ -643,11 +743,15 @@
     "last_checked": "2026-12-09",
     "rank": 26.0,
     "published": "yes",
-    "account_required": "Check account requirements",
+    "account_required": "Yes",
     "free_notes_raw": "",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "Earlier Creative Tools Guide",
-    "student_activity": "Create a small project using public creative projects and professional discovery, then explain one decision you made and what you would change."
+    "student_activity": "Create a small project using public creative projects and professional discovery, then explain one decision you made and what you would change.",
+    "min_age": "13+",
+    "under_16": "With permission",
+    "age_note": "Needs an Adobe account, which is 13+. Adobe asks under-18s to have a parent's or guardian's consent. Under-13s can only use it through a school's Adobe licence.",
+    "similar": ""
   },
   {
     "id": "adobe-portfolio",
@@ -668,11 +772,15 @@
     "last_checked": "2026-12-09",
     "rank": 27.0,
     "published": "yes",
-    "account_required": "Check account requirements",
+    "account_required": "Yes",
     "free_notes_raw": "",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "Earlier Creative Tools Guide",
-    "student_activity": "Create a small project using a focused creative portfolio, then explain one decision you made and what you would change."
+    "student_activity": "Create a small project using a focused creative portfolio, then explain one decision you made and what you would change.",
+    "min_age": "13+",
+    "under_16": "With permission",
+    "age_note": "Needs an Adobe account, which is 13+. Adobe asks under-18s to have a parent's or guardian's consent. Under-13s can only use it through a school's Adobe licence.",
+    "similar": ""
   },
   {
     "id": "blender",
@@ -693,11 +801,15 @@
     "last_checked": "2026-12-09",
     "rank": 28.0,
     "published": "yes",
-    "account_required": "Check account requirements",
+    "account_required": "No",
     "free_notes_raw": "",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "Earlier Creative Tools Guide",
-    "student_activity": "Create a small project using 3d modelling, animation and rendering, then explain one decision you made and what you would change."
+    "student_activity": "Create a small project using 3d modelling, animation and rendering, then explain one decision you made and what you would change.",
+    "min_age": "No sign-up",
+    "under_16": "Yes",
+    "age_note": "Installed open-source app. No account or sign-up.",
+    "similar": ""
   },
   {
     "id": "fusion-in-davinci-resolve",
@@ -718,11 +830,15 @@
     "last_checked": "2026-12-09",
     "rank": 29.0,
     "published": "yes",
-    "account_required": "Check account requirements",
+    "account_required": "No",
     "free_notes_raw": "",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "Earlier Creative Tools Guide",
-    "student_activity": "Create a small project using compositing, effects and motion graphics, then explain one decision you made and what you would change."
+    "student_activity": "Create a small project using compositing, effects and motion graphics, then explain one decision you made and what you would change.",
+    "min_age": "No sign-up",
+    "under_16": "Yes",
+    "age_note": "Free download (a short registration form, not an account). Installed desktop app.",
+    "similar": ""
   },
   {
     "id": "adobe-after-effects",
@@ -743,11 +859,15 @@
     "last_checked": "2026-12-09",
     "rank": 30.0,
     "published": "yes",
-    "account_required": "Check account requirements",
+    "account_required": "Yes",
     "free_notes_raw": "",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "Earlier Creative Tools Guide",
-    "student_activity": "Create a small project using motion graphics, animated titles and visual effects, then explain one decision you made and what you would change."
+    "student_activity": "Create a small project using motion graphics, animated titles and visual effects, then explain one decision you made and what you would change.",
+    "min_age": "13+",
+    "under_16": "With permission",
+    "age_note": "Needs an Adobe account, which is 13+. Adobe asks under-18s to have a parent's or guardian's consent. Under-13s can only use it through a school's Adobe licence.",
+    "similar": ""
   },
   {
     "id": "pexels",
@@ -768,11 +888,15 @@
     "last_checked": "2026-12-09",
     "rank": 31.0,
     "published": "yes",
-    "account_required": "Check account requirements",
+    "account_required": "Optional",
     "free_notes_raw": "",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "Earlier Creative Tools Guide",
-    "student_activity": "Create a small project using stock photography and video, then explain one decision you made and what you would change."
+    "student_activity": "Create a small project using stock photography and video, then explain one decision you made and what you would change.",
+    "min_age": "13+",
+    "under_16": "Yes",
+    "age_note": "No account needed to download. Pexels' terms say under-13s may only use it with a parent's, guardian's or other authorised adult's permission.",
+    "similar": ""
   },
   {
     "id": "unsplash",
@@ -793,11 +917,15 @@
     "last_checked": "2026-12-09",
     "rank": 32.0,
     "published": "yes",
-    "account_required": "Check account requirements",
+    "account_required": "Optional",
     "free_notes_raw": "",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "Earlier Creative Tools Guide",
-    "student_activity": "Create a small project using stock photography, then explain one decision you made and what you would change."
+    "student_activity": "Create a small project using stock photography, then explain one decision you made and what you would change.",
+    "min_age": "13+",
+    "under_16": "Yes",
+    "age_note": "No account needed to download. Unsplash's terms set 13 as the minimum age.",
+    "similar": ""
   },
   {
     "id": "pixabay",
@@ -818,11 +946,15 @@
     "last_checked": "2026-12-09",
     "rank": 33.0,
     "published": "yes",
-    "account_required": "Check account requirements",
+    "account_required": "Optional",
     "free_notes_raw": "",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "Earlier Creative Tools Guide",
-    "student_activity": "Create a small project using images, illustrations, video, music and sound effects, then explain one decision you made and what you would change."
+    "student_activity": "Create a small project using images, illustrations, video, music and sound effects, then explain one decision you made and what you would change.",
+    "min_age": "13+",
+    "under_16": "Yes",
+    "age_note": "Pixabay's terms say under-13s may not use the service. Some features need a free account.",
+    "similar": ""
   },
   {
     "id": "google-fonts",
@@ -843,11 +975,15 @@
     "last_checked": "2026-12-09",
     "rank": 34.0,
     "published": "yes",
-    "account_required": "Check account requirements",
+    "account_required": "No",
     "free_notes_raw": "",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "Earlier Creative Tools Guide",
-    "student_activity": "Create a small project using fonts for documents, graphics and websites, then explain one decision you made and what you would change."
+    "student_activity": "Create a small project using fonts for documents, graphics and websites, then explain one decision you made and what you would change.",
+    "min_age": "No sign-up",
+    "under_16": "Yes",
+    "age_note": "Browse and download fonts without an account.",
+    "similar": ""
   },
   {
     "id": "adobe-stock-free-collection",
@@ -868,11 +1004,15 @@
     "last_checked": "2026-12-09",
     "rank": 35.0,
     "published": "yes",
-    "account_required": "Check account requirements",
+    "account_required": "Yes",
     "free_notes_raw": "",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "Earlier Creative Tools Guide",
-    "student_activity": "Create a small project using a curated selection of stock assets, then explain one decision you made and what you would change."
+    "student_activity": "Create a small project using a curated selection of stock assets, then explain one decision you made and what you would change.",
+    "min_age": "13+",
+    "under_16": "With permission",
+    "age_note": "Downloading needs an Adobe account. Needs an Adobe account, which is 13+. Adobe asks under-18s to have a parent's or guardian's consent. Under-13s can only use it through a school's Adobe licence.",
+    "similar": ""
   },
   {
     "id": "ilovepdf",
@@ -893,11 +1033,15 @@
     "last_checked": "2026-12-09",
     "rank": 36.0,
     "published": "yes",
-    "account_required": "Check account requirements",
+    "account_required": "Optional",
     "free_notes_raw": "",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "Earlier Creative Tools Guide",
-    "student_activity": "Create a small project using common pdf operations such as merging, splitting and adding annotations, then explain one decision you made and what you would change."
+    "student_activity": "Create a small project using common pdf operations such as merging, splitting and adding annotations, then explain one decision you made and what you would change.",
+    "min_age": "18+",
+    "under_16": "With permission",
+    "age_note": "Basic tools work without an account. iLovePDF's terms let under-18s use it with an adult's authorisation, under that adult's responsibility.",
+    "similar": ""
   },
   {
     "id": "adobe-acrobat",
@@ -918,11 +1062,15 @@
     "last_checked": "2026-12-09",
     "rank": 37.0,
     "published": "yes",
-    "account_required": "Check account requirements",
+    "account_required": "Optional",
     "free_notes_raw": "",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "Earlier Creative Tools Guide",
-    "student_activity": "Create a small project using reading, commenting and more advanced pdf workflows, then explain one decision you made and what you would change."
+    "student_activity": "Create a small project using reading, commenting and more advanced pdf workflows, then explain one decision you made and what you would change.",
+    "min_age": "13+",
+    "under_16": "With permission",
+    "age_note": "Acrobat Reader works without signing in. Online tools and editing need an Adobe account (13+, and Adobe asks under-18s to have a parent's or guardian's consent).",
+    "similar": ""
   },
   {
     "id": "excalidraw",
@@ -943,11 +1091,15 @@
     "last_checked": "2026-12-09",
     "rank": 38.0,
     "published": "yes",
-    "account_required": "No for basic",
+    "account_required": "No",
     "free_notes_raw": "Full editor functions\n1 infinite scene\nUnlimited collaborators\nGenerative AI, 10 requests a day\nExport to .png, .svg or 'save to file'\nNotion, Obsidian and other integrations\nLibraries\nE2EE locally in your browser\nOpen-source software for devs",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "User-supplied curated list (12 Nov 2026)",
-    "student_activity": "Sketch a process and ask a peer to add missing steps."
+    "student_activity": "Sketch a process and ask a peer to add missing steps.",
+    "min_age": "No sign-up",
+    "under_16": "Yes",
+    "age_note": "Draw in the browser without signing up. Accounts are only for the paid Excalidraw+.",
+    "similar": ""
   },
   {
     "id": "mindmeister",
@@ -972,7 +1124,11 @@
     "free_notes_raw": "3 mind maps\n\nUnlimited collaborators\n\nTemplates\n\nPresentations\n\nFocus mode\n\nMeisterTask integration\n\nApps for iOS & Android\n\nCreate & edit with AI\nBeta\n\nMindMeister MCP\nBeta",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "User-supplied curated list (12 Nov 2026)",
-    "student_activity": "Map a research question into themes and subtopics."
+    "student_activity": "Map a research question into themes and subtopics.",
+    "min_age": "18+",
+    "under_16": "With permission",
+    "age_note": "MeisterLabs' terms say the service isn't aimed at under-18s, and assume minors use it with a guardian's consent and guidance.",
+    "similar": ""
   },
   {
     "id": "padlet",
@@ -993,11 +1149,15 @@
     "last_checked": "2026-12-09",
     "rank": 40.0,
     "published": "yes",
-    "account_required": "Varies",
+    "account_required": "Optional",
     "free_notes_raw": "3 padlets\nMaximum file size of uploads:20MB file uploads\nNumber of user accounts that can be created:1 user\nMaximum video duration of uploads:2 minute video recordings\nMaximum audio duration of uploads:5 minute audio recordings",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "User-supplied curated list (12 Nov 2026)",
-    "student_activity": "Create a class board of project inspirations with short explanations."
+    "student_activity": "Create a class board of project inspirations with short explanations.",
+    "min_age": "13+",
+    "under_16": "Yes",
+    "age_note": "Students can post to a shared board without an account. Padlet's terms say under-13s need a parent's, guardian's or school's consent and supervision.",
+    "similar": ""
   },
   {
     "id": "google-scholar",
@@ -1018,11 +1178,15 @@
     "last_checked": "2026-12-09",
     "rank": 41.0,
     "published": "yes",
-    "account_required": "No for search",
+    "account_required": "No",
     "free_notes_raw": "Full Free",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "User-supplied curated list (12 Nov 2026)",
-    "student_activity": "Find three papers on a question and follow their cited references."
+    "student_activity": "Find three papers on a question and follow their cited references.",
+    "min_age": "No sign-up",
+    "under_16": "Yes",
+    "age_note": "Search without an account. Saving papers to a library needs a Google account.",
+    "similar": ""
   },
   {
     "id": "zoterobib",
@@ -1043,11 +1207,15 @@
     "last_checked": "2026-12-09",
     "rank": 42.0,
     "published": "yes",
-    "account_required": "No for basic",
+    "account_required": "No",
     "free_notes_raw": "Full Free",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "User-supplied curated list (12 Nov 2026)",
-    "student_activity": "Build and check a five-source bibliography in your course citation style."
+    "student_activity": "Build and check a five-source bibliography in your course citation style.",
+    "min_age": "No sign-up",
+    "under_16": "Yes",
+    "age_note": "No account needed. (A full Zotero account is 13+, with a parent's or guardian's consent until 18.)",
+    "similar": ""
   },
   {
     "id": "connected-papers",
@@ -1068,11 +1236,15 @@
     "last_checked": "2026-12-09",
     "rank": 43.0,
     "published": "yes",
-    "account_required": "Varies",
+    "account_required": "Optional",
     "free_notes_raw": "5 graphs per month, Connected Papers similarity graphs\nPrior and derivative works\nMulti-origin graphs\nSaved papers\nGraph history",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "User-supplied curated list (12 Nov 2026)",
-    "student_activity": "Start from one relevant paper and investigate three connected studies."
+    "student_activity": "Start from one relevant paper and investigate three connected studies.",
+    "min_age": "No sign-up",
+    "under_16": "Yes",
+    "age_note": "A couple of graphs work without an account; a free account gives 5 graphs a month.",
+    "similar": ""
   },
   {
     "id": "semantic-scholar",
@@ -1093,11 +1265,15 @@
     "last_checked": "2026-12-09",
     "rank": 44.0,
     "published": "yes",
-    "account_required": "No for search",
+    "account_required": "Optional",
     "free_notes_raw": "Full Free",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "User-supplied curated list (12 Nov 2026)",
-    "student_activity": "Compare search results for the same research question across two search tools."
+    "student_activity": "Compare search results for the same research question across two search tools.",
+    "min_age": "No sign-up",
+    "under_16": "Yes",
+    "age_note": "Search and read papers without an account; an account adds alerts and a saved library.",
+    "similar": ""
   },
   {
     "id": "framer",
@@ -1122,7 +1298,11 @@
     "free_notes_raw": "Free Framer domain\n\n1 GB bandwidth\n\nDesign pages, 500 AI credits (per month?)",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "User-supplied curated list (12 Nov 2026)",
-    "student_activity": "Build a single project page with a clear story and navigation."
+    "student_activity": "Build a single project page with a clear story and navigation.",
+    "min_age": "Not stated",
+    "under_16": "Not stated",
+    "age_note": "Needs an account. Framer's terms don't state a minimum age, so check with a parent or school before an under-18 signs up.",
+    "similar": ""
   },
   {
     "id": "diagrams-net",
@@ -1143,11 +1323,15 @@
     "last_checked": "2026-12-09",
     "rank": 46.0,
     "published": "yes",
-    "account_required": "No for local usage",
+    "account_required": "No",
     "free_notes_raw": "Full Free",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "User-supplied curated list (12 Nov 2026)",
-    "student_activity": "Draw a process map with a decision and feedback loop."
+    "student_activity": "Draw a process map with a decision and feedback loop.",
+    "min_age": "No sign-up",
+    "under_16": "Yes",
+    "age_note": "No account needed; diagrams are saved to your own device or cloud storage.",
+    "similar": ""
   },
   {
     "id": "photopea",
@@ -1168,11 +1352,15 @@
     "last_checked": "2026-12-09",
     "rank": 47.0,
     "published": "yes",
-    "account_required": "No for basic",
+    "account_required": "No",
     "free_notes_raw": "Full Free?",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "User-supplied curated list (12 Nov 2026)",
-    "student_activity": "Combine two images using layers, selections and a mask."
+    "student_activity": "Combine two images using layers, selections and a mask.",
+    "min_age": "No sign-up",
+    "under_16": "Yes",
+    "age_note": "Runs in the browser without signing up.",
+    "similar": ""
   },
   {
     "id": "piktochart",
@@ -1197,7 +1385,11 @@
     "free_notes_raw": "2 PNG downloads\nUnlimited visual projects\n60 AI Credits\nOnly Free Templates\n1GB storage",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "User-supplied curated list (12 Nov 2026)",
-    "student_activity": "Explain one research finding as a short infographic."
+    "student_activity": "Explain one research finding as a short infographic.",
+    "min_age": "13+",
+    "under_16": "Yes",
+    "age_note": "Piktochart is for users 13 and over; parents, teachers and libraries are responsible for younger children's use.",
+    "similar": ""
   },
   {
     "id": "kapwing",
@@ -1218,11 +1410,15 @@
     "last_checked": "2026-12-09",
     "rank": 49.0,
     "published": "yes",
-    "account_required": "Yes",
+    "account_required": "Optional",
     "free_notes_raw": "Unlimited exports with a watermark\nExport videos up to 4 minutes long\n720p video quality\n5 GB of cloud storage\nCredits usable for:\nAuto-subtitling (up to 10 mins)\nText to speech (up to 1 mins)",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "User-supplied curated list (12 Nov 2026)",
-    "student_activity": "Make a captioned one-minute project summary."
+    "student_activity": "Make a captioned one-minute project summary.",
+    "min_age": "13+",
+    "under_16": "Yes",
+    "age_note": "Some editing works without signing in. Kapwing's privacy policy says under-13s can't create accounts.",
+    "similar": ""
   },
   {
     "id": "bandlab",
@@ -1247,7 +1443,11 @@
     "free_notes_raw": "16-track Studio DAW\nBasic FX and Virtual Instruments\nFree Beats and Samples weekly\nFree AutoPitch vocal effects\nSampler, Drum Machine and Looper",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "User-supplied curated list (12 Nov 2026)",
-    "student_activity": "Record a voice track and build a short soundscape around it."
+    "student_activity": "Record a voice track and build a short soundscape around it.",
+    "min_age": "13+",
+    "under_16": "With permission",
+    "age_note": "BandLab is 13+, and under-18s need a parent's or guardian's consent. Teen accounts are private and can't use chat or comments. BandLab for Education is available to schools.",
+    "similar": ""
   },
   {
     "id": "soundtrap",
@@ -1272,7 +1472,11 @@
     "free_notes_raw": "Unlimited projects\n\n7690+ loops\n\n1480+ one-shots\n\n450+ instruments & sounds\n\n20+ vocal presets\n\nEssential effects\n\n150k+ Sound Effects from freesound.org",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "User-supplied curated list (12 Nov 2026)",
-    "student_activity": "Arrange a short audio piece using several tracks."
+    "student_activity": "Arrange a short audio piece using several tracks.",
+    "min_age": "13+",
+    "under_16": "With permission",
+    "age_note": "Soundtrap is 13+, with a parent's or guardian's consent for minors. Under-13s can only use it through Soundtrap for Education.",
+    "similar": ""
   },
   {
     "id": "chatgpt",
@@ -1293,11 +1497,15 @@
     "last_checked": "2026-12-09",
     "rank": 52.0,
     "published": "yes",
-    "account_required": "Varies",
+    "account_required": "Optional",
     "free_notes_raw": "Unlimited text chats with GPT-6\n\nLimited messages with uploads\n\nLimited image creation\n\nLimited voice chats\n\nLimited deep research\n\nLimited memory and context\n\nLimited Codex access\n\nLimited ChatGPT Work access on desktop",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "User-supplied curated list (12 Nov 2026)",
-    "student_activity": "Ask for three approaches to a project and compare their assumptions."
+    "student_activity": "Ask for three approaches to a project and compare their assumptions.",
+    "min_age": "13+",
+    "under_16": "With permission",
+    "age_note": "OpenAI's terms set 13 as the minimum, and under-18s need a parent's or guardian's permission. Check the academyEX AI guidance before using it for assessments.",
+    "similar": ""
   },
   {
     "id": "google-ai-studio",
@@ -1322,7 +1530,11 @@
     "free_notes_raw": "Google AI Studio gives you an impressive amount at zero cost:\n\nPrompt testing & engineering — Design, iterate, and refine prompts across all Gemini models\n\nMultimodal input — Upload and test images, PDFs, video, and audio files\n\nStructured output testing — Validate JSON schemas and output formats\n\nAI agent building — Create functional AI agents directly in the browser (see our guide: Build AI Agents for Free with Google AI Studio)\n\nCode generation — Use Gemini models for vibe coding and app prototyping\n\nAPI key generation — Get free API keys to use Gemini models in your apps\n\nImage generation — Generate images with Imagen 4 models\n\nVideo generation — Access to Veo models for video creation (paid tier only for API)",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "User-supplied curated list (12 Nov 2026)",
-    "student_activity": "Test the same prompt on sample inputs and compare the results."
+    "student_activity": "Test the same prompt on sample inputs and compare the results.",
+    "min_age": "18+",
+    "under_16": "No",
+    "age_note": "Google AI Studio is limited to users 18 and over, even with supervision.",
+    "similar": ""
   },
   {
     "id": "hugging-face-spaces",
@@ -1343,11 +1555,15 @@
     "last_checked": "2026-12-09",
     "rank": 54.0,
     "published": "yes",
-    "account_required": "Varies",
+    "account_required": "Optional",
     "free_notes_raw": "• Storage: 100 GB private storage.\n• Spaces: Can host up to 2 Gradio Spaces running on ZeroGPU (free shared GPU quota, typically 5 minutes of daily quota).",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "User-supplied curated list (12 Nov 2026)",
-    "student_activity": "Try an image or text demo and document its strengths and errors."
+    "student_activity": "Try an image or text demo and document its strengths and errors.",
+    "min_age": "13+",
+    "under_16": "Yes",
+    "age_note": "Many demos run without signing in. Creating an account (needed to host a Space) is 13+. Community-made demos vary widely in content.",
+    "similar": ""
   },
   {
     "id": "teachable-machine",
@@ -1368,11 +1584,15 @@
     "last_checked": "2026-12-09",
     "rank": 55.0,
     "published": "yes",
-    "account_required": "No for basic",
+    "account_required": "No",
     "free_notes_raw": "Free Full",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "User-supplied curated list (12 Nov 2026)",
-    "student_activity": "Train a classifier for two objects, then test it with unfamiliar examples."
+    "student_activity": "Train a classifier for two objects, then test it with unfamiliar examples.",
+    "min_age": "No sign-up",
+    "under_16": "Yes",
+    "age_note": "No account needed. Saving a project uses Google Drive.",
+    "similar": ""
   },
   {
     "id": "codepen",
@@ -1393,11 +1613,15 @@
     "last_checked": "2026-12-09",
     "rank": 56.0,
     "published": "yes",
-    "account_required": "Varies",
+    "account_required": "Optional",
     "free_notes_raw": "Unlimited Public Pens\n3 files per Pen",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "User-supplied curated list (12 Nov 2026)",
-    "student_activity": "Build a styled button and add a simple interaction."
+    "student_activity": "Build a styled button and add a simple interaction.",
+    "min_age": "18+",
+    "under_16": "With permission",
+    "age_note": "CodePen's terms say accounts are for over-18s; its plain-English summary says 13 to 17-year-olds should have a parent or guardian sign up for them. Under-13s can't use it.",
+    "similar": ""
   },
   {
     "id": "replit",
@@ -1422,7 +1646,11 @@
     "free_notes_raw": "Key Features\n\n• In-Browser Coding: Access to a cloud-based development environment with basic compute resources (typically 1 vCPU and 2 GiB of memory).\n• AI & Agent Credits: Daily-resetting credits to experiment with the Replit Agent and basic AI assistance.\n• Project Creation: Ability to build and edit code across web apps, slides, designs, and animations.\n• Publishing: 1 free published app or deployment (using Lite build or Design Canvas).\n• Built-in Databases: Access to basic cloud databases and object storage for full-stack prototyping.\n\nLimitations\n\n• Published App Expiration: Your single free published app goes offline automatically after 30 days.\n• Replit Badge: Published apps display a “Made with Replit” referral badge.\n• Usage Caps: Daily Agent and AI credits are strictly capped and refresh daily or monthly, meaning heavy AI usage will pause until reset.",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "User-supplied curated list (12 Nov 2026)",
-    "student_activity": "Build a small interactive page and test its behaviour."
+    "student_activity": "Build a small interactive page and test its behaviour.",
+    "min_age": "13+",
+    "under_16": "With permission",
+    "age_note": "Replit's terms set 13 as the minimum, and under-18s need a parent's or guardian's permission.",
+    "similar": ""
   },
   {
     "id": "stackblitz",
@@ -1443,11 +1671,15 @@
     "last_checked": "2026-12-09",
     "rank": 58.0,
     "published": "yes",
-    "account_required": "Varies",
+    "account_required": "Optional",
     "free_notes_raw": "StackBlitz’s fully browser-based IDE\nUnlimited public projects\nOpen and edit public GitHub repositories\nUp to 1MB of file uploads per project\nCommunity support\nPlus all the features of Bolt Personal - Public and private projects\n300K tokens daily limit\n1M tokens per month\nBolt branding on websites\n10MB file upload limit\nWebsite hosting\nUp to 333k web requests\nUnlimited databases",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "User-supplied curated list (12 Nov 2026)",
-    "student_activity": "Open a small web example and change its layout and interaction."
+    "student_activity": "Open a small web example and change its layout and interaction.",
+    "min_age": "18+",
+    "under_16": "No",
+    "age_note": "StackBlitz's terms say users must be 18 or over (or the age of majority, if higher).",
+    "similar": ""
   },
   {
     "id": "github-codespaces",
@@ -1472,7 +1704,11 @@
     "free_notes_raw": "- Unlimited public/private repositories\n\t- Dependabot security and version updates\n\t- 2,000 CI/CD minutes/month\n\t- 500MB of Packages storage\n\t- Give your developers flexible features for project management that adapts to any team, project, and workflow — all alongside your code.\n\t- Get help with most of your GitHub questions and issues in our Community Forum\n\tget an instant dev environment in the cloud, so you can code anywhere on any device.",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "User-supplied curated list (12 Nov 2026)",
-    "student_activity": "Open a repository in a Codespace and run its starter project."
+    "student_activity": "Open a repository in a Codespace and run its starter project.",
+    "min_age": "13+",
+    "under_16": "With permission",
+    "age_note": "Needs a GitHub account, which is 13+. GitHub expects users under the age of majority to have a parent's or guardian's consent.",
+    "similar": ""
   },
   {
     "id": "flourish",
@@ -1497,7 +1733,11 @@
     "free_notes_raw": "Unlimited projects, including visualizations and stories\nFull range of templates for charts, maps and interactive content\nFull privacy for unpublished projects and data\nPublic publishing and embedding, with attribution\nResponsive graphics optimized for every screen size",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "User-supplied curated list (12 Nov 2026)",
-    "student_activity": "Build a chart with a clear annotation explaining one pattern."
+    "student_activity": "Build a chart with a clear annotation explaining one pattern.",
+    "min_age": "13+",
+    "under_16": "Yes",
+    "age_note": "Flourish's terms set 13 as the minimum age.",
+    "similar": ""
   },
   {
     "id": "kumu",
@@ -1522,7 +1762,11 @@
     "free_notes_raw": "Registration and unlimited public projects are always free\nTwo-week free trial of private projects\nProjects can be grouped into independent workspaces\nUnlimited collaborators, maps, and views inside each project\nFull access to Kumu's core features—decorations, filters, clustering, spreadsheet imports, and much more\nEmbed interactive maps on your own blog or website\nTwo-factor authentication (2FA)\nMonthly subscriptions available for private projects and premium upgrades (see pro workspaces below)\nFree private projects for students! See edu discount below.",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "User-supplied curated list (12 Nov 2026)",
-    "student_activity": "Map stakeholders and explain the strongest relationships."
+    "student_activity": "Map stakeholders and explain the strongest relationships.",
+    "min_age": "13+",
+    "under_16": "Yes",
+    "age_note": "Kumu is only available to people aged 13 and over.",
+    "similar": ""
   },
   {
     "id": "rawgraphs",
@@ -1543,11 +1787,15 @@
     "last_checked": "2026-12-09",
     "rank": 62.0,
     "published": "yes",
-    "account_required": "No for basic",
+    "account_required": "No",
     "free_notes_raw": "Full Free - Open Source",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "User-supplied curated list (12 Nov 2026)",
-    "student_activity": "Compare two visual representations of the same small dataset."
+    "student_activity": "Compare two visual representations of the same small dataset.",
+    "min_age": "No sign-up",
+    "under_16": "Yes",
+    "age_note": "Runs in the browser without an account; your data stays on your device.",
+    "similar": ""
   },
   {
     "id": "datawrapper",
@@ -1572,7 +1820,11 @@
     "free_notes_raw": "Create and embed interactive charts, maps, and tables\nPublish and embed visualizations on the web\nDownload your visualizations as PNG images",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "User-supplied curated list (12 Nov 2026)",
-    "student_activity": "Create a chart with an informative title and source note."
+    "student_activity": "Create a chart with an informative title and source note.",
+    "min_age": "Not stated",
+    "under_16": "Not stated",
+    "age_note": "Datawrapper asks you to register with a name and email address. Its terms don't state a minimum age.",
+    "similar": ""
   },
   {
     "id": "observable",
@@ -1597,7 +1849,11 @@
     "free_notes_raw": "Notebooks, Agent (few tokens/day), 1gb/mo file attachments, database connections, embed with watermark, standard support",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "User-supplied curated list (12 Nov 2026)",
-    "student_activity": "Adapt a notebook to explain a small dataset with an interactive control."
+    "student_activity": "Adapt a notebook to explain a small dataset with an interactive control.",
+    "min_age": "13+",
+    "under_16": "Yes",
+    "age_note": "Observable's terms set 13 as the minimum age.",
+    "similar": ""
   },
   {
     "id": "tinkercad",
@@ -1622,7 +1878,11 @@
     "free_notes_raw": "Tinkercad is a free web app for 3D design, electronics, and coding.",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "User-supplied curated list (12 Nov 2026)",
-    "student_activity": "Model a simple object by combining and subtracting shapes."
+    "student_activity": "Model a simple object by combining and subtracting shapes.",
+    "min_age": "Any age",
+    "under_16": "Yes",
+    "age_note": "Under-13s need a parent's approval or a teacher's class code, and their accounts stay private (Safe Mode).",
+    "similar": ""
   },
   {
     "id": "spline",
@@ -1647,7 +1907,11 @@
     "free_notes_raw": "Spline has a free plan. You’ll have limited personal files to get started and unlimited file viewers. You also have access to the Spline Templates and can publish your scenes with a Spline logo.",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "User-supplied curated list (12 Nov 2026)",
-    "student_activity": "Create a scene with one object and a hover or click interaction."
+    "student_activity": "Create a scene with one object and a hover or click interaction.",
+    "min_age": "18+",
+    "under_16": "No",
+    "age_note": "Spline's terms say you must be 18 or over to use it.",
+    "similar": ""
   },
   {
     "id": "sketchfab",
@@ -1668,11 +1932,15 @@
     "last_checked": "2026-12-09",
     "rank": 67.0,
     "published": "yes",
-    "account_required": "Varies",
+    "account_required": "Optional",
     "free_notes_raw": "10 uploads/month, max file size per model 100mb, 10 annotations, viewer API, Partner Network",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "User-supplied curated list (12 Nov 2026)",
-    "student_activity": "Explore a model and annotate observations about its construction."
+    "student_activity": "Explore a model and annotate observations about its construction.",
+    "min_age": "18+",
+    "under_16": "No",
+    "age_note": "You can view models without an account, but Sketchfab's terms prohibit under-18s from registering or using the service.",
+    "similar": ""
   },
   {
     "id": "vectary",
@@ -1697,7 +1965,11 @@
     "free_notes_raw": "Projects\n5\nWorkspace seats\n1\n✓ Studio + Canvas\n✓ Import 3D\n✓ Private share links\n✓ Animations & interactions\n✓ Material optimization\n✓ Project analyzer",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "User-supplied curated list (12 Nov 2026)",
-    "student_activity": "Develop a simple product concept and try different materials."
+    "student_activity": "Develop a simple product concept and try different materials.",
+    "min_age": "13+",
+    "under_16": "With permission",
+    "age_note": "Vectary's terms set 13 as the minimum and require legal capacity to agree to them. Its AI features are 18+.",
+    "similar": ""
   },
   {
     "id": "github-pages",
@@ -1722,7 +1994,11 @@
     "free_notes_raw": "Key Features of the Free Tier\n\n• Cost: $0/month with no expiration or credit card required.\n• Repository Requirement: Your source code must live in a public repository. (Private repositories require a paid plan like Pro or Team).\n• Supported Content: Static files only—including HTML, CSS, JavaScript, and generators like Jekyll. No server-side code (PHP, Python, Node.js) or databases are supported.\n• Custom Domains: Support for custom domains with free SSL/TLS certificates via Let's Encrypt.\n\nUsage Limits\n\n• Storage Limit: 1 GB per repository / published site.\n• Bandwidth Limit: 100 GB per month (soft limit).\n• Build Limit: 10 builds per hour (soft limit, which can be bypassed if using custom GitHub Actions).\n• Site Cap: 1 user or organization site (<owner>.github.io) per account, plus unlimited project sites (<owner>.github.io/<repository-name>).\n• Deployment Timeout: 10 minutes per build.",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "User-supplied curated list (12 Nov 2026)",
-    "student_activity": "Publish a one-page portfolio from an HTML file."
+    "student_activity": "Publish a one-page portfolio from an HTML file.",
+    "min_age": "13+",
+    "under_16": "With permission",
+    "age_note": "Needs a GitHub account, which is 13+. GitHub expects users under the age of majority to have a parent's or guardian's consent.",
+    "similar": ""
   },
   {
     "id": "carrd",
@@ -1747,7 +2023,11 @@
     "free_notes_raw": "• Website Limit: Build and publish up to 3 one-page sites per account.\n• Responsive Layouts: Automatic mobile and desktop scaling across all screen sizes.\n• Templates & Editor: Access to dozens of free starter templates and core building blocks (text, images, buttons, containers, and links).\n• Domain & Hosting: Published on a free carrd.co subdomain (yoursite.carrd.co).\n• SSL Security: Automatic HTTPS / SSL encryption included by default.\n• Unlimited Edits & Bandwidth: Make unlimited updates to your sites with no traffic or bandwidth caps",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "User-supplied curated list (12 Nov 2026)",
-    "student_activity": "Create a project landing page with a summary and evidence links."
+    "student_activity": "Create a project landing page with a summary and evidence links.",
+    "min_age": "18+",
+    "under_16": "With permission",
+    "age_note": "Carrd's terms require you to be 18 to register and publish; 13 to 17-year-olds appear to need a parent's or guardian's approval. Under-13s can't use it.",
+    "similar": ""
   },
   {
     "id": "notion",
@@ -1772,6 +2052,10 @@
     "free_notes_raw": "Trial of Notion AI\n\nBasic forms\n\nBasic sites\n\nNotion Calendar\n\nDatabases including subtasks, dependencies, custom properties and more",
     "tier_status": "Costs and limitations reviewed 2026-12-09",
     "source": "User-supplied curated list (12 Nov 2026)",
-    "student_activity": "Create a project journal linking decisions, evidence and next steps."
+    "student_activity": "Create a project journal linking decisions, evidence and next steps.",
+    "min_age": "14+",
+    "under_16": "Yes",
+    "age_note": "Notion's personal terms say you can't use it if you're 13 or younger.",
+    "similar": ""
   }
 ]

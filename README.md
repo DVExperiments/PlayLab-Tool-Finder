@@ -47,7 +47,7 @@ GitHub may ask you to enable Actions on the repository. If an upload creates a d
 
 You can add a category just by entering a new category name. Category navigation is generated automatically. Cost filtering uses whether the cost text contains “free”; use `Paid` for trial-only products, and describe their trial separately. Learning labels are editorial assessments, not timed tests.
 
-The starter list contains 37 unique published tools; Krita is listed once and two provisional tools are omitted. Detailed plan comparisons are incomplete for many entries and visibly marked as pending. Fill these in using official sources before describing the guide as fully verified. No beginner tutorial links have been invented.
+The master workbook contains 71 unique published tools. Costs and limitations were reviewed against official pricing pages on 2026-12-09 (US$, standard individual prices, before tax). Beginner tutorial links and some pricing links are still to be added. The workbook's `tier_status` column is shown in each tool panel as its review status.
 
 ## 3. Upload the Excel workbook to update the website
 
@@ -68,6 +68,7 @@ The action rebuilds the whole directory from the workbook; removed rows disappea
 - Hide: set `published` to `no`. This removes it from the UI but is NOT a privacy control: the workbook remains public.
 - Reorder: adjust `rank`. Ordering is editorial preference, not a quality score.
 - Remove: delete its row and re-upload.
+- Feedback link: the student resource request form is linked in the sidebar (`index.html`) and at the foot of every tool panel (the `FEEDBACK` constant near the top of `app.js`). Change both if the form moves.
 - Change look: colours, spacing and breakpoints are in `style.css`. Text and structure are in `index.html`; interactive behaviour is in `app.js`.
 
 ## 5. Troubleshooting and recovery
@@ -80,7 +81,7 @@ The action rebuilds the whole directory from the workbook; removed rows disappea
 
 **Restore an earlier workbook:** open `data/tools.xlsx` on GitHub, choose History, open the desired earlier commit, download that workbook, then upload it again as `data/tools.xlsx` in a new commit. The next successful workflow republishes it. Keep a local backup before overwriting.
 
-**Preview without uploading:** double-click index.html to see the bundled starting data. Excel changes require the GitHub workflow or `python scripts/convert.py` locally. Python 3.10+ is sufficient; no packages are needed. Run that command from the extracted folder, then reopen index.html.
+**Preview without uploading:** double-click index.html to see the bundled starting data. Excel changes require the GitHub workflow or `python scripts/convert.py` locally. The bundled `tools.csv`, `tools.json` and `tools.js` were regenerated from `tools.xlsx` on 2026-12-15, so a local preview matches the workbook. Python 3.10+ is sufficient; no packages are needed. Run that command from the extracted folder, then reopen index.html.
 
 ## Scope and verification
 
@@ -89,3 +90,7 @@ Static HTML/CSS/JavaScript, with native accessible modal dialog, keyboard focus 
 This version does not include a questionnaire, favourites, an administrator login or automatic vendor-price monitoring. It prioritises browsing, filtering and useful detail pages. Tier information is your curated content, not a live feed.
 
 References: https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages and https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository
+
+## Public files
+
+The workflow publishes `index.html`, `style.css`, `app.js`, the favicons, `data` and `covers`. This README is no longer copied to the public site, and the sidebar no longer links to it. It stays readable in the GitHub repository. Note that the repository itself is public, as are the data files.

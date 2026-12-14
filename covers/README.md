@@ -22,6 +22,8 @@ For local previews copy images into this covers folder and reload index.html. On
 
 ## Current filename reference
 
+All 71 tools currently have a cover. Keep each image under 500 KB; larger images were resized to 1280 px wide and compressed on 2026-12-15.
+
 | Tool | Cover filename |
 |---|---|
 | Clipchamp | `clipchamp.png` |
@@ -61,3 +63,37 @@ For local previews copy images into this covers folder and reload index.html. On
 | Adobe Stock Free Collection | `adobe-stock-free-collection.png` |
 | iLovePDF | `ilovepdf.png` |
 | Adobe Acrobat | `adobe-acrobat.png` |
+| Excalidraw | `excalidraw.png` |
+| MindMeister | `mindmeister.png` |
+| Padlet | `padlet.png` |
+| Google Scholar | `google-scholar.png` |
+| ZoteroBib | `zoterobib.png` |
+| Connected Papers | `connected-papers.png` |
+| Semantic Scholar | `semantic-scholar.png` |
+| Framer | `framer.png` |
+| diagrams.net | `diagrams-net.png` |
+| Photopea | `photopea.png` |
+| Piktochart | `piktochart.png` |
+| Kapwing | `kapwing.png` |
+| BandLab | `bandlab.png` |
+| Soundtrap | `soundtrap.png` |
+| ChatGPT | `chatgpt.png` |
+| Google AI Studio | `google-ai-studio.png` |
+| Hugging Face Spaces | `hugging-face-spaces.png` |
+| Teachable Machine | `teachable-machine.png` |
+| CodePen | `codepen.png` |
+| Replit | `replit.png` |
+| StackBlitz | `stackblitz.png` |
+| GitHub Codespaces | `github-codespaces.png` |
+| Flourish | `flourish.png` |
+| Kumu | `kumu.png` |
+| RAWGraphs | `rawgraphs.png` |
+| Datawrapper | `datawrapper.png` |
+| Observable | `observable.png` |
+| Tinkercad | `tinkercad.png` |
+| Spline | `spline.png` |
+| Sketchfab | `sketchfab.png` |
+| Vectary | `vectary.png` |
+| GitHub Pages | `github-pages.png` |
+| Carrd | `carrd.png` |
+| Notion | `notion.png` |

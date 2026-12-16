@@ -22,7 +22,7 @@ For local previews copy images into this covers folder and reload index.html. On
 
 ## Current filename reference
 
-71 of 101 tools have a cover. The 30 tools added on 2026-12-15 don't have one yet and show the plain card until you upload `covers/<id>.png`. Keep each image under 500 KB and ideally 1280 × 720.
+98 of 100 tools have a cover. Still needed: `webaim-contrast-checker.png`, `imovie.png`. Keep each image under 500 KB and ideally 1280 × 720.
 
 | Tool | Cover filename | Cover uploaded? |
 |---|---|---|
@@ -97,33 +97,32 @@ For local previews copy images into this covers folder and reload index.html. On
 | GitHub Pages | `github-pages.png` | Yes |
 | Carrd | `carrd.png` | Yes |
 | Notion | `notion.png` | Yes |
-| Gemini Notebook (NotebookLM) | `notebooklm.png` | Not yet |
-| Microsoft Copilot | `microsoft-copilot.png` | Not yet |
-| Claude | `claude.png` | Not yet |
-| Gemini | `gemini.png` | Not yet |
-| Zotero | `zotero.png` | Not yet |
-| ResearchRabbit | `researchrabbit.png` | Not yet |
-| Elicit | `elicit.png` | Not yet |
-| Twine | `twine.png` | Not yet |
-| Scratch | `scratch.png` | Not yet |
-| GDevelop | `gdevelop.png` | Not yet |
-| Godot | `godot.png` | Not yet |
-| Pencil2D | `pencil2d.png` | Not yet |
-| Rive | `rive.png` | Not yet |
-| LottieFiles | `lottiefiles.png` | Not yet |
-| Freesound | `freesound.png` | Not yet |
-| Uppbeat | `uppbeat.png` | Not yet |
-| Coolors | `coolors.png` | Not yet |
-| Adobe Color | `adobe-color.png` | Not yet |
-| The Noun Project | `noun-project.png` | Not yet |
-| Squoosh | `squoosh.png` | Not yet |
-| remove.bg | `remove-bg.png` | Not yet |
+| Gemini Notebook (NotebookLM) | `notebooklm.png` | Yes |
+| Microsoft Copilot | `microsoft-copilot.png` | Yes |
+| Claude | `claude.png` | Yes |
+| Gemini | `gemini.png` | Yes |
+| Zotero | `zotero.png` | Yes |
+| ResearchRabbit | `researchrabbit.png` | Yes |
+| Elicit | `elicit.png` | Yes |
+| Twine | `twine.png` | Yes |
+| Scratch | `scratch.png` | Yes |
+| GDevelop | `gdevelop.png` | Yes |
+| Godot | `godot.png` | Yes |
+| Pencil2D | `pencil2d.png` | Yes |
+| Rive | `rive.png` | Yes |
+| LottieFiles | `lottiefiles.png` | Yes |
+| Freesound | `freesound.png` | Yes |
+| Uppbeat | `uppbeat.png` | Yes |
+| Coolors | `coolors.png` | Yes |
+| Adobe Color | `adobe-color.png` | Yes |
+| The Noun Project | `noun-project.png` | Yes |
+| Squoosh | `squoosh.png` | Yes |
 | WebAIM Contrast Checker | `webaim-contrast-checker.png` | Not yet |
-| Milanote | `milanote.png` | Not yet |
-| Trello | `trello.png` | Not yet |
-| Microsoft PowerPoint | `powerpoint.png` | Not yet |
-| Gamma | `gamma.png` | Not yet |
-| Genially | `genially.png` | Not yet |
-| Loom | `loom.png` | Not yet |
-| Shotcut | `shotcut.png` | Not yet |
+| Milanote | `milanote.png` | Yes |
+| Trello | `trello.png` | Yes |
+| Microsoft PowerPoint | `powerpoint.png` | Yes |
+| Gamma | `gamma.png` | Yes |
+| Genially | `genially.png` | Yes |
+| Loom | `loom.png` | Yes |
+| Shotcut | `shotcut.png` | Yes |
 | iMovie | `imovie.png` | Not yet |

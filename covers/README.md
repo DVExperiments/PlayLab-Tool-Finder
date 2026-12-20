@@ -22,7 +22,7 @@ For local previews copy images into this covers folder and reload index.html. On
 
 ## Current filename reference
 
-All 100 tools have a cover. Keep each image under 500 KB and ideally 1280 × 720.
+All 102 tools have a cover. Keep each image under 500 KB and ideally 1280 × 720.
 
 | Tool | Cover filename |
 |---|---|
@@ -126,3 +126,5 @@ All 100 tools have a cover. Keep each image under 500 KB and ideally 1280 × 720
 | Loom | `loom.png` |
 | Shotcut | `shotcut.png` |
 | iMovie | `imovie.png` |
+| jamovi | `jamovi.png` |
+| darktable | `darktable.png` |

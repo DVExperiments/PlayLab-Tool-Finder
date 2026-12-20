@@ -52,7 +52,7 @@ GitHub may ask you to enable Actions on the repository. If an upload creates a d
 
 You can add a category just by entering a new category name. Category navigation is generated automatically. Cost filtering uses whether the cost text contains “free”; use `Paid` for trial-only products, and describe their trial separately. Learning labels are editorial assessments, not timed tests.
 
-The master workbook contains 100 unique published tools across 17 categories (remove.bg was removed on 2026-12-17). Costs and limitations for the original 71 were reviewed against official pricing pages on 2026-12-09, and the tools added on 2026-12-15 were reviewed that day (US$, standard individual prices, before tax; Genially is priced in euros). Beginner tutorial links and some pricing links are still to be added. The workbook's `tier_status` column is shown in each tool panel as its review status.
+The master workbook contains 102 unique published tools across 17 categories (remove.bg was removed on 2026-12-17; jamovi and darktable were added on 2026-12-21). Costs and limitations for the original 71 were reviewed against official pricing pages on 2026-12-09, and the tools added on 2026-12-15 were reviewed that day (US$, standard individual prices, before tax; Genially is priced in euros). Beginner tutorial links and some pricing links are still to be added. The workbook's `tier_status` column is shown in each tool panel as its review status.
 
 ## 3. Upload the Excel workbook to update the website
 
@@ -90,7 +90,7 @@ The action rebuilds the whole directory from the workbook; removed rows disappea
 
 **Restore an earlier workbook:** open `data/tools.xlsx` on GitHub, choose History, open the desired earlier commit, download that workbook, then upload it again as `data/tools.xlsx` in a new commit. The next successful workflow republishes it. Keep a local backup before overwriting.
 
-**Preview without uploading:** double-click index.html to see the bundled starting data. Excel changes require the GitHub workflow or `python scripts/convert.py` locally. The bundled `tools.csv`, `tools.json` and `tools.js` were regenerated from `tools.xlsx` on 2026-12-15, so a local preview matches the workbook. Python 3.10+ is sufficient; no packages are needed. Run that command from the extracted folder, then reopen index.html.
+**Preview without uploading:** double-click index.html to see the bundled starting data. Excel changes require the GitHub workflow or `python scripts/convert.py` locally. The bundled `tools.csv`, `tools.json` and `tools.js` were regenerated from `tools.xlsx` on 2026-12-21, so a local preview matches the workbook. Python 3.10+ is sufficient; no packages are needed. Run that command from the extracted folder, then reopen index.html.
 
 ## Scope and verification
 
